@@ -1,24 +1,24 @@
 Welcome to the SSLVisionJavaClient wiki!
 
-* About
-This software implements a java client for SSL-vision (https://github.com/RoboCup-SSL/ssl-vision/wiki) software.
+## About
+This software implements a java client for SSL-vision software (https://github.com/RoboCup-SSL/ssl-vision/wiki).
 The purpose of the project is to track robots in experiments, not to play in the ssl league.
 The current software only tracks robots, all other messages are ignored.
 
-* Installation instructions using maven:
+## Installation instructions using maven:
        Add the following repository to your pom file:
-                <repository>
+             <repository>
 		    <id>jitpack.io</id>
 		    <url>https://jitpack.io</url>
 		</repository>
       Add the following dependencies to your pom file (replace adequate version number):
-                <dependency>
+            <dependency>
   		    <groupId>com.github.biorobaw</groupId>
   		    <artifactId>SSLVisionJavaClient</artifactId>
   		    <version>v0.2.0</version>
   	        </dependency>
 
-* Usage
+## Usage
      The following functions must be called in the respective order:
        1. setOffset（）
              Optional function, synchronizes the clock with the ssl-vision server.
@@ -32,3 +32,7 @@ The current software only tracks robots, all other messages are ignored.
        4. closeListener()
              Closes the listener thread.
              Must be called at the end of the program.
+
+## TODO
+Currently, getDetection returns unprocessed packages.
+Future editions may add filtering to the positions received by the camera and may combine measurements of multiple cameras. Currently this features are not provided.
