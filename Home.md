@@ -35,4 +35,4 @@ The current software only tracks robots, all other messages are ignored.
 
 ## TODO
 Currently, getDetection returns unprocessed packages.
-Future editions may add filtering to the positions received by the camera and may combine measurements of multiple cameras. Currently this features are not provided.
+Future editions may add filtering to the positions received by the camera and may combine measurements from multiple cameras. Currently this features are not provided.
